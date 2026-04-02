@@ -1,0 +1,142 @@
+[
+  {
+    "id": "eval_001",
+    "question": "What was Apple's total revenue in the most recent fiscal year?",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["revenue", "billion", "apple", "fiscal"],
+    "notes": "Direct factual lookup — should hit AAPL 10-K"
+  },
+  {
+    "id": "eval_002",
+    "question": "What supply chain risks did Apple mention in its 10-K filing?",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["supply chain", "manufacturing", "component", "risk"],
+    "notes": "Keyword-heavy — hybrid search should outperform vector-only"
+  },
+  {
+    "id": "eval_003",
+    "question": "How does Microsoft describe its cloud computing and Azure segment?",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["cloud", "azure", "microsoft", "revenue"],
+    "notes": "Semantic query — should hit MSFT 10-K cloud discussion"
+  },
+  {
+    "id": "eval_004",
+    "question": "What did Tesla say about its vehicle production capacity and manufacturing?",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["production", "manufacturing", "vehicle", "capacity", "tesla"],
+    "notes": "Tesla production details from 10-K"
+  },
+  {
+    "id": "eval_005",
+    "question": "What are Apple's main competitive risks?",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["competition", "competitive", "market", "apple"],
+    "notes": "Should surface risk factors section"
+  },
+  {
+    "id": "eval_006",
+    "question": "How does Microsoft describe its artificial intelligence and AI strategy?",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["artificial intelligence", "ai", "microsoft"],
+    "notes": "AI mention in MSFT 10-K — tests semantic retrieval"
+  },
+  {
+    "id": "eval_007",
+    "question": "What did Tesla mention about autonomous driving and self-driving technology?",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["autonomous", "self-driving", "autopilot", "tesla"],
+    "notes": "FSD / Autopilot section in TSLA 10-K"
+  },
+  {
+    "id": "eval_008",
+    "question": "What are Microsoft's largest revenue categories?",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["revenue", "segment", "microsoft", "billion"],
+    "notes": "Revenue breakdown from MSFT 10-K"
+  },
+  {
+    "id": "eval_009",
+    "question": "What legal proceedings or litigation did Apple disclose?",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["legal", "litigation", "proceedings", "apple"],
+    "notes": "Legal section of AAPL 10-K"
+  },
+  {
+    "id": "eval_010",
+    "question": "How does Tesla describe its energy generation and storage business?",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["energy", "storage", "solar", "tesla"],
+    "notes": "Tesla energy segment discussion"
+  },
+  {
+    "id": "eval_011",
+    "question": "What do retail investors on Reddit say about Tesla stock valuation?",
+    "expected_source_types": ["reddit"],
+    "expected_keywords": ["tesla", "valuation", "stock", "price"],
+    "notes": "Reddit sentiment — should NOT hit SEC filings"
+  },
+  {
+    "id": "eval_012",
+    "question": "What concerns are retail investors discussing about tech stocks?",
+    "expected_source_types": ["reddit"],
+    "expected_keywords": ["tech", "stock", "concern", "market"],
+    "notes": "Reddit discourse — broad market sentiment"
+  },
+  {
+    "id": "eval_013",
+    "question": "What do investors on Reddit think about Microsoft's AI investments?",
+    "expected_source_types": ["reddit"],
+    "expected_keywords": ["microsoft", "ai", "invest"],
+    "notes": "Cross-source — could surface SEC + Reddit"
+  },
+  {
+    "id": "eval_014",
+    "question": "What recent news is there about Apple earnings or financial results?",
+    "expected_source_types": ["news", "sec_filing"],
+    "expected_keywords": ["apple", "earnings", "revenue", "results"],
+    "notes": "Should surface news articles and possibly SEC chunks"
+  },
+  {
+    "id": "eval_015",
+    "question": "What are analysts saying about the stock market in recent news?",
+    "expected_source_types": ["news"],
+    "expected_keywords": ["market", "analyst", "stock"],
+    "notes": "News-heavy query"
+  },
+  {
+    "id": "eval_016",
+    "question": "What risk factors are common across Apple, Microsoft, and Tesla filings?",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["risk", "competition", "regulation", "cybersecurity"],
+    "notes": "Multi-company comparison — tests cross-document retrieval"
+  },
+  {
+    "id": "eval_017",
+    "question": "What did Apple say about its services segment revenue growth?",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["services", "revenue", "growth", "apple"],
+    "notes": "Apple Services segment — specific section of AAPL 10-K"
+  },
+  {
+    "id": "eval_018",
+    "question": "How does Tesla describe its competition from other EV manufacturers?",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["competition", "electric", "vehicle", "manufacturer", "tesla"],
+    "notes": "EV competitive landscape in TSLA 10-K"
+  },
+  {
+    "id": "eval_019",
+    "question": "What is the weather like today?",
+    "expected_source_types": [],
+    "expected_keywords": [],
+    "notes": "Out-of-scope question — system should say it cannot find relevant context"
+  },
+  {
+    "id": "eval_020",
+    "question": "AAPL total net sales fiscal 2024",
+    "expected_source_types": ["sec_filing"],
+    "expected_keywords": ["revenue", "net sales", "apple", "billion"],
+    "notes": "Short keyword query — tests BM25 leg of hybrid retrieval with ticker symbol"
+  }
+]
